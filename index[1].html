@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lodestar AI Research</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="#top">Lodestar</a>
+    <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#library">Library</a>
+      <a href="#news">News</a>
+      <a href="#join">Careers</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <canvas id="field" aria-hidden="true"></canvas>
+      <div>
+        <h1>We study how machines learn, and how to make them trustworthy.</h1>
+        <p>Open research in language, vision, robotics and AI safety.</p>
+        <a class="button" href="#publications">Read our papers</a>
+        <p class="hint">Click the blue area to start a new search for the lowest point.</p>
+      </div>
+    </section>
+
+    <section id="research">
+      <h2>Research areas</h2>
+      <div class="areas">
+        <article><h3>Language</h3><p>Models that reason across many languages, including those with little data.</p></article>
+        <article><h3>Vision</h3><p>Systems that read images, documents and video.</p></article>
+        <article><h3>Robotics</h3><p>Robots that learn new tasks from a few demonstrations.</p></article>
+        <article><h3>Safety</h3><p>Methods to test, explain and correct model behavior.</p></article>
+      </div>
+    </section>
+
+    <section id="publications">
+      <h2>Publications</h2>
+      <div class="tools">
+        <input id="search" type="search" placeholder="Search by title" aria-label="Search publications">
+        <div id="filters">
+          <button data-area="all" aria-pressed="true">All</button>
+          <button data-area="Language" aria-pressed="false">Language</button>
+          <button data-area="Vision" aria-pressed="false">Vision</button>
+          <button data-area="Robotics" aria-pressed="false">Robotics</button>
+          <button data-area="Safety" aria-pressed="false">Safety</button>
+        </div>
+      </div>
+      <ul id="papers"></ul>
+      <p id="empty" hidden>No papers match. Try a shorter search or choose All.</p>
+    </section>
+
+    <section id="library">
+      <h2>Research library</h2>
+      <div id="tabs"></div>
+      <div id="items"></div>
+    </section>
+
+    <section id="news">
+      <h2>News</h2>
+      <p><time datetime="2026-12-10">10 December 2026</time> Our multilingual benchmark is now open to researchers.</p>
+      <p><time datetime="2026-11-02">2 November 2026</time> Applications open for the summer research internship.</p>
+    </section>
+
+    <section id="join">
+      <h2>Join the lab</h2>
+      <p>Leave your email and we’ll tell you about open positions.</p>
+      <form id="signup">
+        <input type="email" required placeholder="you@example.com" aria-label="Email address">
+        <button class="button">Notify me</button>
+      </form>
+      <p id="message" role="status"></p>
+    </section>
+  </main>
+
+  <footer>© 2026 Lodestar AI Research</footer>
+  <script src="script.js"></script>
+</body>
+</html>
